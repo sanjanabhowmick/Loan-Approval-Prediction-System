@@ -31,7 +31,7 @@ ml_model = load_ml_model()
 
 # --- Header ---
 st.title("💰 Loan Approval Prediction & AI Advisor")
-st.caption("Developed by Mandril Sircar | Powered by Scikit-Learn & Google Gemini")
+st.caption("Developed by sanjana Bhowmick | Powered by Scikit-Learn & Google Gemini")
 st.write(
     "Enter your details below to check if your loan is likely to be approved, "
     "see why in simple words, and get easy next steps."
